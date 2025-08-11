@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "tz.co.saikolojia-kiganjani",
+      "type": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig",
+      "sourceType": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tz.co.saikolojia-kiganjani.api-key",
+      "type": "java.lang.String",
+      "sourceType": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig"
+    },
+    {
+      "name": "tz.co.saikolojia-kiganjani.downstream-url",
+      "type": "java.lang.String",
+      "sourceType": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig"
+    },
+    {
+      "name": "tz.co.saikolojia-kiganjani.secret-key",
+      "type": "java.lang.String",
+      "sourceType": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig"
+    },
+    {
+      "name": "tz.co.saikolojia-kiganjani.source-address",
+      "type": "java.lang.String",
+      "sourceType": "tz.co.saikolojia.saikolojiakiganjani.config.ApplicationPropertiesConfig"
+    }
+  ],
+  "hints": []
+}

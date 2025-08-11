@@ -1,0 +1,12 @@
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/SaikolojiaKiganjaniApplication.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/config/ApplicationPropertiesConfig.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/utils/Response.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/model/ResponseMessage.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/serviceimpl/BulkSmsIntegrationServiceImpl.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/config/RestTemplateConfig.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/model/MessageRequestDto.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/model/UserAccount.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/controller/BulkSmsController.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/config/SwaggerUiConfig.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/service/BulkSmsIntegrationService.java
+/root/kiganjani/saikolojia-kiganjani-sms-service/src/main/java/tz/co/saikolojia/saikolojiakiganjani/model/Recipient.java

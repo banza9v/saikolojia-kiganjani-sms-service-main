@@ -1,0 +1,13 @@
+META-INF/spring-configuration-metadata.json
+tz/co/saikolojia/saikolojiakiganjani/SaikolojiaKiganjaniApplication.class
+tz/co/saikolojia/saikolojiakiganjani/utils/Response.class
+tz/co/saikolojia/saikolojiakiganjani/config/RestTemplateConfig.class
+tz/co/saikolojia/saikolojiakiganjani/model/Recipient.class
+tz/co/saikolojia/saikolojiakiganjani/model/MessageRequestDto.class
+tz/co/saikolojia/saikolojiakiganjani/controller/BulkSmsController.class
+tz/co/saikolojia/saikolojiakiganjani/service/BulkSmsIntegrationService.class
+tz/co/saikolojia/saikolojiakiganjani/config/ApplicationPropertiesConfig.class
+tz/co/saikolojia/saikolojiakiganjani/serviceimpl/BulkSmsIntegrationServiceImpl.class
+tz/co/saikolojia/saikolojiakiganjani/model/UserAccount.class
+tz/co/saikolojia/saikolojiakiganjani/config/SwaggerUiConfig.class
+tz/co/saikolojia/saikolojiakiganjani/model/ResponseMessage.class
